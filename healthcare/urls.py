@@ -17,7 +17,8 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 from . import views
-
+# i am adding one more comment in thhis project
+# this is another one
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', views.index, name='index'),
