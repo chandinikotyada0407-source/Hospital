@@ -17,8 +17,6 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 from . import views
-#  i am adding comment in url page
-# this is the 2 nd comment 
 
 urlpatterns = [
     path('admin/', admin.site.urls),
