@@ -19,6 +19,8 @@ from django.urls import path
 from . import views
 # i am adding one more comment in thhis project
 # this is another one
+#this is third comment
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', views.index, name='index'),
